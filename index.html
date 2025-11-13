@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/VVMWhGeRvM</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/emojis/970948625029038101.gif?size=48&animated=true&name=erhhhbbooo') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #ffffffff; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ffffffff; 
+            text-shadow: 0px 0px 8px #ffffffff, 0px 0px 15px #ffffffff, 0px 0px 25px #ffffffff; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #ffffffff; 
+            text-shadow: 0px 0px 8px #ffffffff, 0px 0px 15px #ffffffff, 0px 0px 25px #ffffffff; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1414678579446550688/1438647389505323020/Screenshot_2025-10-18_212336.png?ex=6917a44a&is=691652ca&hm=a7b6f92de937a98d49e40835d5a949819e9682fcd44b5022486de98721d681e1&" alt="Discord Image">
+     </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1414678579446550688/1438650353741598901/1114.MP3?ex=6917a70d&is=6916558d&hm=baf371ff879de2d721aeeb20828f8352f10d76617c4c99214919c70b4da31aaa&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+<div class="text">ياشيطان</div>
+    <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">discord.gg/VVMWhGeRvM</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
+"Duśkwither". 
